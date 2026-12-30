@@ -2,17 +2,83 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8">
-    <title>Meus estudos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Checklist de Publicação de BI</title>
   </head>
-  <body> 
-    <h1>Olá, eu sou Rafael!</h1>
-    <p>Estou aprendendo GitHub e desenvolvimneto Web.</p>
+  <body>
+    <header>
+      <h1>Checklist de Publicação de BI</h1>
+      <p>Projeto de estudo com informações fictícias.</p>
+    </header>
 
-    <h2>Meus obejetivos</h2>
-    <ul>
-      <li>Aprender HTML</li>
-      <li>Praticar SQL</li>
-      <li>Criar meus próprios projetos</li>
-    </ul>
+    <main>
+      <section>
+        <h2>Identificação do painel</h2>
+
+        <label for="painel">nome do painel:</label>
+        <input id="painel" type="text" placeholder="Ex.: Painel de Operações">
+
+        <label for="versao">Versão:</label>
+        <input id="versao" type="text" placeholder="Ex.: 1.0">
+      </section>
+
+      <section>
+        <h2>Verificações</h2>
+
+        <p>
+          <label>
+            <input type="checkbox" class="verificacao">
+              Atualização concluida sem erros.
+          </label>
+        </p>
+
+        <p>
+          <label>
+            <input type="checkbox" class="verificacao">
+            Filtros conferidos.
+          </label>
+        </p>
+
+        <p>
+          <label>
+            <input type="checkbox" class="verificacao">
+            Totais comparados com uma referência.
+          </label>
+        </p>
+
+        <p>
+          <label>
+            <input type="checkbox" class="verificacao">
+            Datas e horários dos dados conferidos.
+          </label>
+        </p>
+
+        <p>
+          <label>
+            <input type="checkbox" class="verificacao">
+            Visuais e titulos revisados.
+          </label>
+        </p>
+
+        <p>
+          <label>
+            <input type="checkbox" class="verificacao">
+            Revisão pelo responsável registrada.
+          </label>
+        </p>
+      </section>
+
+    </section>
+      <h2>Observações</h2>
+
+      <label for="observacoes">Anote pendências ou detalhes:</label>
+      <textarea id="observacoes" rows="4"></textarea>
+    </section>
+    </main>
+
+    <footer>
+      <p>Preencher o checklist não substitui a aprovação do responsável.</p>
+    </footer>
   </body>
 </html>
+        
